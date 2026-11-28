@@ -16,6 +16,15 @@
         "url": "https://www.linkedin.com/feed/update/urn:li:share:7513965293128486912/"
       }
     },
+    "networking/aws-api-gateway-vs-kubernetes-gateway-api.md": {
+      "devto": {
+        "content_hash": "64ea54fe8c04a668d017f4f89c590bb35fa8cb526c4c9f53ced5a42d69f482be",
+        "posted_at": "2026-11-28T15:04:05+00:00",
+        "remote_id": "5139645",
+        "state": "draft",
+        "url": "https://dev.to/nazmur96/aws-api-gateway-vs-kubernetes-gateway-api-learn-the-difference-by-building-both-51mh-temp-slug-3876091"
+      }
+    },
     "networking/kubernetes-networking-explained.md": {
       "devto": {
         "content_hash": "8add05eff5a2b84d75ae0078e7cf15c814dff01f1c417252731c4b4be7802e1b",
