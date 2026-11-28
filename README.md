@@ -67,6 +67,7 @@ A script I can't explain is not a success. The unit of progress is **comprehensi
 
 ## Standalone references
 
+- [AWS API Gateway vs Kubernetes Gateway API](https://github.com/nazmur96/devops-learning-journal/blob/main/networking/aws-api-gateway-vs-kubernetes-gateway-api.md) — a three-architecture EKS project guide covering API management, private backends, JWT authorization, and canary routing.
 - [DevOps / SRE Authentication](https://github.com/nazmur96/devops-sre-authentication) — a long-form reference, drill book, hands-on labs, and troubleshooting playbook for authentication and identity across DevOps platforms.
 
 This lives in its own repository because it is a complete reference book rather
