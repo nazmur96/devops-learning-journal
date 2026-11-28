@@ -19,10 +19,17 @@
     "networking/aws-api-gateway-vs-kubernetes-gateway-api.md": {
       "devto": {
         "content_hash": "64ea54fe8c04a668d017f4f89c590bb35fa8cb526c4c9f53ced5a42d69f482be",
-        "posted_at": "2026-11-28T15:04:05+00:00",
+        "posted_at": "2026-11-28T16:07:42+00:00",
         "remote_id": "5139645",
-        "state": "draft",
-        "url": "https://dev.to/nazmur96/aws-api-gateway-vs-kubernetes-gateway-api-learn-the-difference-by-building-both-51mh-temp-slug-3876091"
+        "state": "published",
+        "url": "https://dev.to/nazmur96/aws-api-gateway-vs-kubernetes-gateway-api-learn-the-difference-by-building-both-35pi"
+      },
+      "linkedin": {
+        "content_hash": "9383fd55743baf386e3b1225f9c4457fa21cef9b733304c8bd526f72a6c2d647",
+        "posted_at": "2026-11-28T16:07:43+00:00",
+        "remote_id": "urn:li:share:7532475320852123648",
+        "state": "published",
+        "url": "https://www.linkedin.com/feed/update/urn:li:share:7532475320852123648/"
       }
     },
     "networking/kubernetes-networking-explained.md": {
